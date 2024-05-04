@@ -13,6 +13,9 @@ Welcome to the project-group15 wiki!
 [Project SQL Queries and Views](https://github.com/TCNJ-degoodj/project-group15/blob/main/docs/project%20sql%20queries%20and%20views%20-%20Google%20Docs.pdf)
 
 
+[Databases Report](https://github.com/TCNJ-degoodj/project-group15/blob/main/docs/databases%20report%20.pdf)
+
+
 [Database Proposal Video](https://youtu.be/Z6x4zcMGRzg)
 
 
